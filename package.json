@@ -1,0 +1,32 @@
+{
+  "name": "bigeight",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ."
+  },
+  "author": "",
+  "contributors": [
+    "Nathanaël Houn",
+    "Cynthia Maillard",
+    "François Poguet",
+    "Lancelot Vega",
+    "Éléa Jacquin",
+    "Marie-Almina Gindre",
+    "Loïc Grandperrin",
+    "Jérémy Thiébaud"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "bcrypt": "^5.0.0",
+    "body-parser": "^1.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "jsonwebtoken": "^8.5.1",
+    "mysql": "^2.18.1",
+    "path": "^0.12.7"
+  }
+}
